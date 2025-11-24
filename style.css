@@ -30,3 +30,14 @@
     text-align: center;
     margin: auto;
 }
+
+/*colores del boton*/
+body.light-mode #bTheme{
+    background-color: #000000;
+    box-shadow: black 0px 0px 10px;
+}
+
+body.dark-mode #bTheme{
+    background-color: #ffffff;
+    box-shadow: white 0px 0px 10px;
+}
