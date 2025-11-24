@@ -1,0 +1,32 @@
+#bTheme{
+   position: fixed0;
+   top: 20px;
+   height: 40px;
+   width: 40px;
+   right: 20px;
+   border: none;
+   cursor: pointer;
+} 
+/*tema oscuro*/
+
+.dark-mode {
+  background-color: black;
+  color: white;
+}
+
+/*tema claro*/
+.light-mode{
+    background-color: white;
+    color: black;
+}
+
+/*centrando el parrafo*/
+
+.centered {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    margin: auto;
+}
